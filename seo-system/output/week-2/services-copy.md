@@ -1,6 +1,6 @@
 # GBP services copy
 
-- Date: 2026-12-11
+- Date: 2026-12-18
 - Brand: Conrad Mortgage / Conrad Team
 - Phone: 216-250-9078
 - Status: DRAFT — human pastes into GBP Services
@@ -11,7 +11,7 @@
 ## Service: Conventional purchase mortgages
 
 - Description:
-  Home purchase loans for **Greater Cleveland and Northeast Ohio** — from first conversation through **clear-to-close**, with honest planning for **the last realistic pre-holiday business days** when **title**, **appraisal**, and **insurance** still run **shortened December hours**. You get a **condition list refreshed for late December** (what you supply vs. what the team verifies), **written updates** when a third party moves **signing** into January honestly — not silence while you pack for **holiday travel** — and plain-language **cash-to-close** while vendors and loan teams still share **year-end calendars**.
+  Home purchase loans for **Greater Cleveland and Northeast Ohio** — from first conversation through **clear-to-close**, with honest planning for **the final business days before Christmas week** when **title**, **appraisal**, and **insurance** post **Christmas Eve** or **year-end hours**. You get a **condition list refreshed for the last pre-Christmas week** (what you upload vs. what the team verifies), **written updates** when **signing** moves into **Christmas week** or **early January** honestly — not silence while you finalize **holiday travel** — plus plain-language **cash-to-close** and a **written restart plan** after holiday closures so you know who owns the next step when offices reopen.
 - Do not say:
   Rate quotes, “lowest rates,” guaranteed approval, guaranteed closing dates, legal or real estate advice on contingencies, or program promises you have not confirmed in GBP admin.
 
@@ -20,7 +20,7 @@
 ## Service: First-time homebuyer conversations
 
 - Description:
-  **First home in Greater Cleveland** before **holiday travel?** Start with a **pre-approval conversation** on what pre-approval **means and does not mean** for **your** file — which **open conditions** still need to land **before offices close** vs. what can wait until **January** with eyes open, how to refresh **year-end pay stubs**, **gift-fund letters**, or **insurance renewals** mid-file, and who confirms items are **received and assigned** so work does not stall in **late December**. Plain English on **earnest money timing**, **one accountable contact** with a named backup when **holiday PTO** stacks across lenders and vendors — education only, no pressure, no neighborhood steering.
+  **First home in Greater Cleveland** before **Christmas travel?** Start with a **last upload check** on what still needs your file — which **open conditions** must land **before Christmas-week office closures** vs. what can wait until **the first January business days** with eyes open, how to refresh **year-end pay stubs**, **gift-fund letters**, or **insurance** mid-file, and who confirms items are **received and assigned** so work does not stall in the **final pre-Christmas business week**. Plain English on **pre-approval boundaries**, **earnest money timing**, **one accountable contact** with a named backup on **holiday coverage**, and a **written queue snapshot** before you leave town — education only, no pressure, no neighborhood steering.
 - Do not say:
   OHFA or down-payment program guarantees, FHA/VA/USDA unless a human confirms those products on this listing, tax or legal advice on gifts or earnest money, or neighborhood steering.
 
@@ -29,7 +29,7 @@
 ## Service: Refinance conversations
 
 - Description:
-  **Refinance still on your year-end list?** We start with **your calendar and documents**, then talk payment, term, and break-even honestly — including when **opening in late December** buys less than **a clean January start** once **holiday office closures** compress vendor turnaround. Planning covers **open loan conditions** before year-end, **title** and **insurance** items that can block clear-to-close even when the loan feels nearly done, realistic buffers when **signing** depends on teams clearing **December backlog** in the last business days of the year, and **fees and cash-to-close** walked through **before** you leave town — with proactive written notice when third-party steps move dates during compressed weeks.
+  **Refinance still active in the final pre-Christmas week?** We start with **your calendar and documents**, then talk payment, term, and break-even honestly — including when **forcing a signing** before **Christmas week** buys less than **a clean early-January restart** once **holiday closures** compress vendor turnaround. Planning covers **open loan conditions** before vendors go to **limited hours**, **title** and **insurance** items that can block clear-to-close even when the loan feels nearly done, **written notice** when milestones slip into **Christmas week** or **January**, and **fees and cash-to-close** walked through **before** travel — plus who sends updates when your primary contact is on **holiday PTO**.
 - Do not say:
   Rate quotes, “save $X per month,” guaranteed savings, guaranteed appraisal or title dates, or approval promises.
 
@@ -38,7 +38,7 @@
 ## Service: Cleveland & Northeast Ohio home loans
 
 - Description:
-  Local mortgage guidance for buyers and homeowners across Greater Cleveland, Strongsville, Westlake, Solon, Akron, Canton, and surrounding communities. Conrad Mortgage / Conrad Team emphasizes **late-December vendor transparency** on active files — written notice when title, appraisal, or insurance shifts your parallel calendar into January — plus **pre-holiday file continuity** with one accountable backup when your primary contact and vendors share **year-end closures**, **condition lists with owners** refreshed before travel, and **clear-to-close in plain English** as December turns toward holiday week.
+  Local mortgage guidance for buyers and homeowners across Greater Cleveland, Strongsville, Westlake, Solon, Akron, Canton, and surrounding communities. Conrad Mortgage / Conrad Team emphasizes **Christmas-week vs. early January honesty** on active files — **written updates** when title, appraisal, or insurance shifts your parallel calendar across **holiday closures** — plus **post-holiday file continuity** with one accountable backup when vendors and loan teams share **Christmas-week calendars**, **condition lists with owners** refreshed in the **last business days before Christmas**, and **clear-to-close in plain English** as the year turns toward holiday week.
 - Do not say:
   Invented street address (unless verified in GBP), “#1 lender in Cleveland,” review counts, or service-area claims that do not match your GBP service-area settings.
 
