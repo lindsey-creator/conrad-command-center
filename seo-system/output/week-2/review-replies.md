@@ -1,6 +1,6 @@
 # Review reply drafts
 
-- Date: 2026-12-23
+- Date: 2026-12-30
 - Brand: Conrad Mortgage / Conrad Team
 - Phone in copy: 216-250-9078
 - Status: DRAFT — human posts in GBP
@@ -10,9 +10,9 @@
 
 **NO_REVIEWS_PROVIDED**
 
-Human should paste new GBP reviews into the next Wednesday Automation follow-up (reviewer name as shown, stars if visible, full review text). Re-run or hand-edit from the templates in `content/seo-drafts/2026-12-23/review-replies.md`.
+Human should paste new GBP reviews into the next Wednesday Automation follow-up (reviewer name as shown, stars if visible, full review text). Re-run or hand-edit from the templates in `content/seo-drafts/2026-12-30/review-replies.md`.
 
-**Theme:** Christmas-week signing honesty · written early January restart plan · upload check before Christmas travel · early January restart clarity · one accountable backup on holiday coverage · post-holiday file continuity. Aligned to Tue 2026-12-22 competitor teardown, Mon 2026-12-21 category audit, Fri 2026-12-18 services, Thu 2026-12-17 posts.
+**Theme:** Post-Christmas upload check · between-holidays honesty · written early-January restart as New Year approaches · one accountable thread through holiday PTO · post-holiday file continuity. Aligned to Tue 2026-12-29 competitor teardown, Mon 2026-12-28 category audit, Fri 2026-12-25 services, Thu 2026-12-24 posts.
 
 ---
 
@@ -24,7 +24,7 @@ Human should paste new GBP reviews into the next Wednesday Automation follow-up 
   > [PASTE REVIEW TEXT]
 - Draft reply:
 
-  Hi [NAME] — thank you for sharing this. [DETAIL THEY WROTE] is exactly what we aim for in **Greater Cleveland and Northeast Ohio** — **Christmas-week signing honesty** when **title, appraisal, or insurance** runs **limited holiday hours**, a **written early January restart** so milestones do not feel forgotten over the holiday, an **upload check before Christmas travel** when your items still matter, **one accountable backup** when your primary contact shares **holiday PTO**, and **post-holiday file continuity** when offices reopen.
+  Hi [NAME] — thank you for sharing this. [DETAIL THEY WROTE] is exactly what we aim for in **Greater Cleveland and Northeast Ohio** — a **post-Christmas upload check** when limited vendor hours resume, **between-holidays honesty** when **title, appraisal, or insurance** may not move until **early January**, a **written early-January restart** before **New Year's** so milestones do not feel forgotten, **one accountable thread** when your primary contact shares **holiday PTO**, and **post-holiday file continuity** when teams return from between-holidays calendars.
 
   If [LO FIRST NAME IF KNOWN] or anyone here can help again, message us on this profile or call **216-250-9078**.
 
@@ -42,7 +42,7 @@ Human should paste new GBP reviews into the next Wednesday Automation follow-up 
   > [PASTE REVIEW TEXT]
 - Draft reply:
 
-  Hi [NAME] — thank you for the honest feedback. We are glad [DETAIL THEY PRAISED] worked for you, and we take [DETAIL THEY CRITICIZED] seriously — you deserved **Christmas-week updates in writing** when vendor calendars compress, an **upload and condition reset before travel**, **early January restart clarity** instead of vague "someone will call" language, **named owners** on what still blocks closing, and **one backup contact** who has read your file through holiday coverage.
+  Hi [NAME] — thank you for the honest feedback. We are glad [DETAIL THEY PRAISED] worked for you, and we take [DETAIL THEY CRITICIZED] seriously — you deserved **between-holidays updates in writing** when vendor calendars compress, a **post-Christmas upload and condition reset** before travel, **early-January restart clarity** instead of vague "someone will call after New Year's" language, **named owners** on what still blocks closing, and **one backup contact** who has read your file through holiday coverage.
 
   We would like to learn more and make it right. Please message us here or call **216-250-9078** and ask for [LO FIRST NAME IF KNOWN or "our office"]. We will follow up directly.
 
@@ -60,7 +60,7 @@ Human should paste new GBP reviews into the next Wednesday Automation follow-up 
   > [PASTE REVIEW TEXT]
 - Draft reply:
 
-  Hi [NAME] — I am sorry this fell short of what you expected. [REFLECT ONE SPECIFIC DETAIL THEY WROTE] matters, and you deserved **one accountable contact**, **written Christmas-week status** when milestones slip toward **early January**, an **upload check before holiday travel** — not a frozen list you discovered at the airport — a **written restart plan** after holiday week, and a **backup** who has read your file — not silence or conflicting dates from different parties.
+  Hi [NAME] — I am sorry this fell short of what you expected. [REFLECT ONE SPECIFIC DETAIL THEY WROTE] matters, and you deserved **one accountable contact**, **written between-holidays status** when milestones slip toward **early January**, a **post-Christmas upload check** — not a frozen list you discovered after travel — a **written restart plan** as the calendar turns — not silence from Christmas through New Year's — and a **backup** who has read your file through holiday overlap.
 
   We want to hear from you directly. Call **216-250-9078** or message us here with the best way to reach you — a lead team member will respond personally.
 
